@@ -1,0 +1,1718 @@
+fileFormatVersion: 2
+guid: ecefaf81072d20a45bfcbf8d7f9a43f9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5047034070396893586
+    second: FuzzyBees_0
+  - first:
+      213: 6609116973096614543
+    second: FuzzyBees_1
+  - first:
+      213: 7059817923833396834
+    second: FuzzyBees_2
+  - first:
+      213: 4763217211017543297
+    second: FuzzyBees_3
+  - first:
+      213: -6158226333117015571
+    second: FuzzyBees_4
+  - first:
+      213: 1157519962632132854
+    second: FuzzyBees_5
+  - first:
+      213: 3108601314516176976
+    second: FuzzyBees_6
+  - first:
+      213: 6967204470113903318
+    second: FuzzyBees_7
+  - first:
+      213: -3823107748131827160
+    second: FuzzyBees_8
+  - first:
+      213: -4017683332142804255
+    second: FuzzyBees_9
+  - first:
+      213: -9097710624410844772
+    second: FuzzyBees_10
+  - first:
+      213: 2782687597708481554
+    second: FuzzyBees_11
+  - first:
+      213: 2603311912583047699
+    second: FuzzyBees_12
+  - first:
+      213: 4359776546546317951
+    second: FuzzyBees_13
+  - first:
+      213: 7366512914879429712
+    second: FuzzyBees_14
+  - first:
+      213: 9044101305957213605
+    second: FuzzyBees_15
+  - first:
+      213: -2063246932569392417
+    second: FuzzyBees_16
+  - first:
+      213: 8919398095933029009
+    second: FuzzyBees_17
+  - first:
+      213: 3561082006042131581
+    second: FuzzyBees_18
+  - first:
+      213: -5264158526261240943
+    second: FuzzyBees_19
+  - first:
+      213: 1546937052956001113
+    second: FuzzyBees_20
+  - first:
+      213: 7198306668946381539
+    second: FuzzyBees_21
+  - first:
+      213: 4069167039584422565
+    second: FuzzyBees_22
+  - first:
+      213: -210522632857503621
+    second: FuzzyBees_23
+  - first:
+      213: 3256166686706758917
+    second: FuzzyBees_24
+  - first:
+      213: 1564249049638742596
+    second: FuzzyBees_25
+  - first:
+      213: 3981964206071910129
+    second: FuzzyBees_26
+  - first:
+      213: -5223070174351006637
+    second: FuzzyBees_27
+  - first:
+      213: 2914055708566522108
+    second: FuzzyBees_28
+  - first:
+      213: -8320034071981247899
+    second: FuzzyBees_29
+  - first:
+      213: -8597028233711240215
+    second: FuzzyBees_30
+  - first:
+      213: 4531741560814106129
+    second: FuzzyBees_31
+  - first:
+      213: -2737521427602572856
+    second: FuzzyBees_32
+  - first:
+      213: -3517854612395410504
+    second: FuzzyBees_33
+  - first:
+      213: -6469873511626916007
+    second: FuzzyBees_34
+  - first:
+      213: -6784963350666823650
+    second: FuzzyBees_35
+  - first:
+      213: 8973521986251785516
+    second: FuzzyBees_36
+  - first:
+      213: -741471742928074698
+    second: FuzzyBees_37
+  - first:
+      213: -3077157986366842389
+    second: FuzzyBees_38
+  - first:
+      213: 298580590056747945
+    second: FuzzyBees_39
+  - first:
+      213: -8907800980917215556
+    second: FuzzyBees_40
+  - first:
+      213: -6379231176191937217
+    second: FuzzyBees_41
+  - first:
+      213: -9064537702008797897
+    second: FuzzyBees_42
+  - first:
+      213: 2316978080447593632
+    second: FuzzyBees_43
+  - first:
+      213: 3058432832562653847
+    second: FuzzyBees_44
+  - first:
+      213: 6163573109067322690
+    second: FuzzyBees_45
+  - first:
+      213: 949950787898180533
+    second: FuzzyBees_46
+  - first:
+      213: -1399737853154754812
+    second: FuzzyBees_47
+  - first:
+      213: -3034148903277873116
+    second: FuzzyBees_48
+  - first:
+      213: 1997215954475854548
+    second: FuzzyBees_49
+  - first:
+      213: 3644841155788875352
+    second: FuzzyBees_50
+  - first:
+      213: -6484482345359388047
+    second: FuzzyBees_51
+  - first:
+      213: -5745179224868138487
+    second: FuzzyBees_52
+  - first:
+      213: -6212264687048213576
+    second: FuzzyBees_53
+  - first:
+      213: 8206164542540786696
+    second: FuzzyBees_54
+  - first:
+      213: -5353416163198099593
+    second: FuzzyBees_55
+  - first:
+      213: 6194074566338084181
+    second: FuzzyBees_56
+  - first:
+      213: -265697553915741262
+    second: FuzzyBees_57
+  - first:
+      213: -1342118663853537085
+    second: FuzzyBees_58
+  - first:
+      213: 5759499445822705394
+    second: FuzzyBees_59
+  - first:
+      213: 4359281145059566099
+    second: FuzzyBees_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FuzzyBees_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 337
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299fc472fbaaa0640800000000000000
+      internalID: 5047034070396893586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_1
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 280
+        width: 42
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8abd64dedc48bb50800000000000000
+      internalID: 6609116973096614543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_2
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 287
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e76094ff289f160800000000000000
+      internalID: 7059817923833396834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_3
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 280
+        width: 42
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e3aba11d85a1240800000000000000
+      internalID: 4763217211017543297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_4
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 286
+        width: 65
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de99a1817c5998aa0800000000000000
+      internalID: -6158226333117015571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_5
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 304
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f89c11f546501010800000000000000
+      internalID: 1157519962632132854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_6
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 303
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0509c0cec68f32b20800000000000000
+      internalID: 3108601314516176976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_7
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 271
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d227ae3d8b70b060800000000000000
+      internalID: 6967204470113903318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_8
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 273
+        width: 42
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8221f8e32c791fac0800000000000000
+      internalID: -3823107748131827160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_9
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 273
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2de97cb425e38c0800000000000000
+      internalID: -4017683332142804255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_10
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 269
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91c1ba83607eb180800000000000000
+      internalID: -9097710624410844772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_11
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 271
+        width: 42
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2149c4670a71e9620800000000000000
+      internalID: 2782687597708481554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_12
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 270
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a2e0d3462d02420800000000000000
+      internalID: 2603311912583047699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_13
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 280
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7af8f48ba9018c30800000000000000
+      internalID: 4359776546546317951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_14
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 280
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c37b4777c1b3660800000000000000
+      internalID: 7366512914879429712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_15
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 230
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5e936583a138d70800000000000000
+      internalID: 9044101305957213605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_16
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 234
+        width: 41
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda794ca8dfdd53e0800000000000000
+      internalID: -2063246932569392417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_17
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 233
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a326eaf4118cb70800000000000000
+      internalID: 8919398095933029009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_18
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 231
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c3d2297318b6130800000000000000
+      internalID: 3561082006042131581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_19
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 231
+        width: 41
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bdad806b3f1f6b0800000000000000
+      internalID: -5264158526261240943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_20
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 228
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953055bbd03d77510800000000000000
+      internalID: 1546937052956001113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_21
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 185
+        width: 57
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eadfd2f6c585e360800000000000000
+      internalID: 7198306668946381539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_22
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 186
+        width: 84
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa4826fcd5987830800000000000000
+      internalID: 4069167039584422565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_23
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 194
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b783953e7c2141df0800000000000000
+      internalID: -210522632857503621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 182
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505fd92895a303d20800000000000000
+      internalID: 3256166686706758917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_25
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 184
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44aa5ff093455b510800000000000000
+      internalID: 1564249049638742596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_26
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 183
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe8c3b1957c24730800000000000000
+      internalID: 3981964206071910129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_27
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 185
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354eed4795de387b0800000000000000
+      internalID: -5223070174351006637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_28
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 185
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf88ec44a3ec07820800000000000000
+      internalID: 2914055708566522108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_29
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 184
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562396cc71d498c80800000000000000
+      internalID: -8320034071981247899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 146
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb33a5de5831b880800000000000000
+      internalID: -8597028233711240215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_31
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 145
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116f23a70faf3ee30800000000000000
+      internalID: 4531741560814106129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_32
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 143
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c97abef3ce520ad0800000000000000
+      internalID: -2737521427602572856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_33
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 143
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbb3b05ed11e2fc0800000000000000
+      internalID: -3517854612395410504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_34
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 144
+        width: 36
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95fb4cde1546636a0800000000000000
+      internalID: -6469873511626916007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_35
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 92
+        width: 91
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18b575e7c7f6d1a0800000000000000
+      internalID: -6784963350666823650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_36
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 135
+        width: 52
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2502b6e3ba588c70800000000000000
+      internalID: 8973521986251785516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_37
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 134
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63848c7d063c5b5f0800000000000000
+      internalID: -741471742928074698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_38
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 134
+        width: 45
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be919d86d1dbb45d0800000000000000
+      internalID: -3077157986366842389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_39
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 107
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3b827f675c42400800000000000000
+      internalID: 298580590056747945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_40
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 105
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe9d821432216480800000000000000
+      internalID: -8907800980917215556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_41
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 104
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f357bfa3b0b6877a0800000000000000
+      internalID: -6379231176191937217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_42
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 105
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73541aa6cfa443280800000000000000
+      internalID: -9064537702008797897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_43
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 105
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0acf17dc94f872020800000000000000
+      internalID: 2316978080447593632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_44
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 64
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ae94af47cb17a20800000000000000
+      internalID: 3058432832562653847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_45
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 67
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2459b113619698550800000000000000
+      internalID: 6163573109067322690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_46
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 64
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b306c26537ee2d00800000000000000
+      internalID: 949950787898180533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_47
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 65
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ffa04b6d1239ce0800000000000000
+      internalID: -1399737853154754812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_48
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 66
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4283b78e5a984e5d0800000000000000
+      internalID: -3034148903277873116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_49
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 9
+        width: 255
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4daa642345987bb10800000000000000
+      internalID: 1997215954475854548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_50
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 24
+        width: 50
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856258158b3159230800000000000000
+      internalID: 3644841155788875352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_51
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 26
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172df84c9ad7206a0800000000000000
+      internalID: -6484482345359388047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_52
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902d7ca2fe50540b0800000000000000
+      internalID: -5745179224868138487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_53
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbb9cd5e2a99c9a0800000000000000
+      internalID: -6212264687048213576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_54
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 0
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80cac8e5c2722e170800000000000000
+      internalID: 8206164542540786696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_55
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 0
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f1eb9fc58d4b5b0800000000000000
+      internalID: -5353416163198099593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_56
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 0
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55dfcde1006c5f550800000000000000
+      internalID: 6194074566338084181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_57
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 0
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb79218b7d005cf0800000000000000
+      internalID: -265697553915741262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_58
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c88692af26df5de0800000000000000
+      internalID: -1342118663853537085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_59
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 1
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe42581b3addef40800000000000000
+      internalID: 5759499445822705394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FuzzyBees_60
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 3
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312655fda174f7c30800000000000000
+      internalID: 4359281145059566099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FuzzyBees_0: 5047034070396893586
+      FuzzyBees_1: 6609116973096614543
+      FuzzyBees_10: -9097710624410844772
+      FuzzyBees_11: 2782687597708481554
+      FuzzyBees_12: 2603311912583047699
+      FuzzyBees_13: 4359776546546317951
+      FuzzyBees_14: 7366512914879429712
+      FuzzyBees_15: 9044101305957213605
+      FuzzyBees_16: -2063246932569392417
+      FuzzyBees_17: 8919398095933029009
+      FuzzyBees_18: 3561082006042131581
+      FuzzyBees_19: -5264158526261240943
+      FuzzyBees_2: 7059817923833396834
+      FuzzyBees_20: 1546937052956001113
+      FuzzyBees_21: 7198306668946381539
+      FuzzyBees_22: 4069167039584422565
+      FuzzyBees_23: -210522632857503621
+      FuzzyBees_24: 3256166686706758917
+      FuzzyBees_25: 1564249049638742596
+      FuzzyBees_26: 3981964206071910129
+      FuzzyBees_27: -5223070174351006637
+      FuzzyBees_28: 2914055708566522108
+      FuzzyBees_29: -8320034071981247899
+      FuzzyBees_3: 4763217211017543297
+      FuzzyBees_30: -8597028233711240215
+      FuzzyBees_31: 4531741560814106129
+      FuzzyBees_32: -2737521427602572856
+      FuzzyBees_33: -3517854612395410504
+      FuzzyBees_34: -6469873511626916007
+      FuzzyBees_35: -6784963350666823650
+      FuzzyBees_36: 8973521986251785516
+      FuzzyBees_37: -741471742928074698
+      FuzzyBees_38: -3077157986366842389
+      FuzzyBees_39: 298580590056747945
+      FuzzyBees_4: -6158226333117015571
+      FuzzyBees_40: -8907800980917215556
+      FuzzyBees_41: -6379231176191937217
+      FuzzyBees_42: -9064537702008797897
+      FuzzyBees_43: 2316978080447593632
+      FuzzyBees_44: 3058432832562653847
+      FuzzyBees_45: 6163573109067322690
+      FuzzyBees_46: 949950787898180533
+      FuzzyBees_47: -1399737853154754812
+      FuzzyBees_48: -3034148903277873116
+      FuzzyBees_49: 1997215954475854548
+      FuzzyBees_5: 1157519962632132854
+      FuzzyBees_50: 3644841155788875352
+      FuzzyBees_51: -6484482345359388047
+      FuzzyBees_52: -5745179224868138487
+      FuzzyBees_53: -6212264687048213576
+      FuzzyBees_54: 8206164542540786696
+      FuzzyBees_55: -5353416163198099593
+      FuzzyBees_56: 6194074566338084181
+      FuzzyBees_57: -265697553915741262
+      FuzzyBees_58: -1342118663853537085
+      FuzzyBees_59: 5759499445822705394
+      FuzzyBees_6: 3108601314516176976
+      FuzzyBees_60: 4359281145059566099
+      FuzzyBees_7: 6967204470113903318
+      FuzzyBees_8: -3823107748131827160
+      FuzzyBees_9: -4017683332142804255
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
