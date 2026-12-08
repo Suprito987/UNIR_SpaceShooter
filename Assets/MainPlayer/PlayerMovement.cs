@@ -48,6 +48,8 @@ public class PlayerMovement : MonoBehaviour
 
         timeToFire += Time.deltaTime;
         timeLeftImmunity -= Time.deltaTime;
+        timeTripleProjectile -= Time.deltaTime;
+        timeHomingProjectile -= Time.deltaTime;
 
         if (mustShot && timeToFire > PlayerFireRate) // No es para nada la mejor forma de combinar powerups, pero al ser pocos me sirve :P
         {
@@ -152,7 +154,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void OnTriggerStay2D(Collider2D collision)
     {
-        if (collision.CompareTag("Enemy") && timeLeftImmunity < 0)
+        if ((collision.CompareTag("Enemy") || collision.CompareTag("EnemyProjectile")) && timeLeftImmunity < 0)
         {
             if (HaveShield)
             {

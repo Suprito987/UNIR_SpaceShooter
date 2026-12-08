@@ -33,6 +33,7 @@ public class EnemyBase : MonoBehaviour
     {
         if (collision.CompareTag("PlayerProyectil"))
         {
+            Destroy(collision.gameObject);
             Destroy(this.gameObject);
         }
     }

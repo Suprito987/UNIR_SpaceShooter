@@ -586,7 +586,7 @@ MonoBehaviour:
   inputFire: {fileID: -5341172538878606050, guid: 8030d3e19b0dfea4c9465fa26a0c2622, type: 3}
   inputBomb: {fileID: 2778430109190147704, guid: 8030d3e19b0dfea4c9465fa26a0c2622, type: 3}
   ShootProjectile: {fileID: 1920580909766479903, guid: 5192ff348a145ee46b32aacb3fe95a03, type: 3}
-  HomingProjectile: {fileID: 1920580909766479903, guid: 5192ff348a145ee46b32aacb3fe95a03, type: 3}
+  HomingProjectile: {fileID: 6723047772678186293, guid: 7251e821558060240968067532ec4bd0, type: 3}
   PlayerMoveSpeed: 8
   PlayerFireRate: 0.5
   DurationTripleShot: 10
@@ -949,11 +949,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6678461260110241778, guid: 51579e97e3f965a4ea957be726914192, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.7
+      value: 2.61
       objectReference: {fileID: 0}
     - target: {fileID: 6678461260110241778, guid: 51579e97e3f965a4ea957be726914192, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.6
+      value: 0.02
       objectReference: {fileID: 0}
     - target: {fileID: 6678461260110241778, guid: 51579e97e3f965a4ea957be726914192, type: 3}
       propertyPath: m_LocalPosition.z
@@ -985,6 +985,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6678461260110241778, guid: 51579e97e3f965a4ea957be726914192, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8451831288054160817, guid: 51579e97e3f965a4ea957be726914192, type: 3}
+      propertyPath: PowerUpSpeed
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []

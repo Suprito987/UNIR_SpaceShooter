@@ -9,6 +9,7 @@ TagManager:
   - PU_Shield
   - PU_TripleShot
   - PU_HomingShot
+  - EnemyProjectile
   layers:
   - Default
   - TransparentFX
