@@ -1,3 +1,4 @@
+using NUnit.Framework.Constraints;
 using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -9,12 +10,16 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] InputActionReference inputBomb;
 
     [SerializeField] GameObject ShootProjectile;
+    [SerializeField] GameObject HomingProjectile;
 
     public float PlayerMoveSpeed;
     public float PlayerFireRate;
     private bool HaveShield;
     private float timeHomingProjectile;
     private float timeTripleProjectile;
+
+    [SerializeField] float DurationTripleShot;
+    [SerializeField] float DurationHomingShot;
 
     private Rigidbody2D _rb;
     private Animator _anim;
@@ -44,10 +49,30 @@ public class PlayerMovement : MonoBehaviour
         timeToFire += Time.deltaTime;
         timeLeftImmunity -= Time.deltaTime;
 
-        if (mustShot && timeToFire > PlayerFireRate)
+        if (mustShot && timeToFire > PlayerFireRate) // No es para nada la mejor forma de combinar powerups, pero al ser pocos me sirve :P
         {
-            Instantiate(ShootProjectile, PlayerCannon.transform.position, this.transform.rotation);
-            timeToFire = 0;
+            if (timeHomingProjectile > 0)
+            {
+                Instantiate(HomingProjectile, PlayerCannon.transform.position, this.transform.rotation);
+                if (timeTripleProjectile > 0)
+                {
+                    Debug.Log("Oh baby a triple");
+                    Instantiate(HomingProjectile, PlayerCannon.transform.position + new Vector3(-0.2f, 0, 0), this.transform.rotation);
+                    Instantiate(HomingProjectile, PlayerCannon.transform.position + new Vector3(0.2f, 0, 0), this.transform.rotation);
+                }
+                timeToFire = 0;
+            }
+            else
+            {
+                Instantiate(ShootProjectile, PlayerCannon.transform.position, this.transform.rotation);
+                if (timeTripleProjectile > 0)
+                {
+                    Debug.Log("Oh baby a triple");
+                    Instantiate(ShootProjectile, PlayerCannon.transform.position + new Vector3(-0.2f, 0, 0), this.transform.rotation);
+                    Instantiate(ShootProjectile, PlayerCannon.transform.position + new Vector3(0.2f, 0, 0), this.transform.rotation);
+                }
+                timeToFire = 0;
+            }
         }
 
         _anim.SetBool("Recovering", timeLeftImmunity > 0);
@@ -145,6 +170,14 @@ public class PlayerMovement : MonoBehaviour
         {
             HaveShield = true;
             PlayerShield.transform.GetComponent<SpriteRenderer>().enabled = true;
+        }
+        if (collision.CompareTag("PU_TripleShot"))
+        {
+            timeTripleProjectile = DurationTripleShot;
+        }
+        if (collision.CompareTag("PU_HomingShot"))
+        {
+            timeHomingProjectile = DurationHomingShot;
         }
     }
 }
