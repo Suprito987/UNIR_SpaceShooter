@@ -17,15 +17,20 @@ public class PlayerMovement : MonoBehaviour
     private float timeTripleProjectile;
 
     private Rigidbody2D _rb;
+    private Animator _anim;
     private float timeToFire;
 
     public int health;
     [SerializeField] float immuneTime;
     private float timeLeftImmunity;
 
+    [SerializeField] GameObject PlayerShield;
+    [SerializeField] GameObject PlayerCannon;
+
     void Start()
     {
         _rb = GetComponent<Rigidbody2D>();
+        _anim = GetComponent<Animator>();
         timeToFire = 0;
         timeLeftImmunity = 0;
     }
@@ -34,20 +39,24 @@ public class PlayerMovement : MonoBehaviour
     void Update()
     {
         _rb.linearVelocity = rawMovement * PlayerMoveSpeed;
-        
+        if (!Mathf.Approximately(_rb.linearVelocityX, 0f)) transform.localScale = new Vector3(Mathf.Sign(-_rb.linearVelocityX), 1f, 1f);
+
         timeToFire += Time.deltaTime;
         timeLeftImmunity -= Time.deltaTime;
 
         if (mustShot && timeToFire > PlayerFireRate)
         {
-            Instantiate(ShootProjectile, this.transform.position, this.transform.rotation);
+            Instantiate(ShootProjectile, PlayerCannon.transform.position, this.transform.rotation);
             timeToFire = 0;
-            //mustShot = false;
         }
+
+        _anim.SetBool("Recovering", timeLeftImmunity > 0);
+        _anim.SetBool("HorizontalMove", _rb.linearVelocityX > 0.1 || _rb.linearVelocityX < -0.1);
     }
 
     private void Awake()
     {
+        // Play LESS GOO
     }
 
     private void OnEnable()
@@ -109,9 +118,9 @@ public class PlayerMovement : MonoBehaviour
 
         inputFire.action.started -= OnFire;
         //inputFire.action.performed -= OnFire;
-        //inputFire.action.canceled -= OnFire;
+        inputFire.action.canceled -= OnFire;
 
-        inputBomb.action.started -= OnBomb;
+        //inputBomb.action.started -= OnBomb;
         //inputBomb.action.performed -= OnBomb;
         //inputBomb.action.canceled -= OnBomb;
     }
@@ -120,9 +129,22 @@ public class PlayerMovement : MonoBehaviour
     {
         if (collision.CompareTag("Enemy") && timeLeftImmunity < 0)
         {
-            Debug.Log("Dañado!");
-            health -= 1;
-            timeLeftImmunity = immuneTime;
+            if (HaveShield)
+            {
+                HaveShield = false;
+                PlayerShield.transform.GetComponent<SpriteRenderer>().enabled = false;
+                timeLeftImmunity = immuneTime / 2;
+            }
+            else
+            {
+                health -= 1;
+                timeLeftImmunity = immuneTime;
+            }
+        }
+        if (collision.CompareTag("PU_Shield"))
+        {
+            HaveShield = true;
+            PlayerShield.transform.GetComponent<SpriteRenderer>().enabled = true;
         }
     }
 }
