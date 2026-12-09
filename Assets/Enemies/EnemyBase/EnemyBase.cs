@@ -36,5 +36,6 @@ public class EnemyBase : MonoBehaviour
             Destroy(collision.gameObject);
             Destroy(this.gameObject);
         }
+        if (collision.CompareTag("BordeEnemy")) Destroy(this.gameObject);
     }
 }

@@ -12,8 +12,8 @@ GameObject:
   - component: {fileID: 8691125793860576312}
   - component: {fileID: 3774538513906741202}
   - component: {fileID: 2331447286338563171}
-  m_Layer: 0
-  m_Name: EnemyShoot
+  m_Layer: 7
+  m_Name: EnemyBaseShoot
   m_TagString: EnemyProjectile
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -122,7 +122,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2802224093682855548}
   - component: {fileID: 8558447061091003645}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}

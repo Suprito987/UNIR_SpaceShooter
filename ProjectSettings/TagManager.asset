@@ -10,6 +10,7 @@ TagManager:
   - PU_TripleShot
   - PU_HomingShot
   - EnemyProjectile
+  - BordeEnemy
   layers:
   - Default
   - TransparentFX
@@ -19,7 +20,7 @@ TagManager:
   - UI
   - PlayerProyectil
   - Enemy
-  - 
+  - Borde
   - 
   - 
   - 

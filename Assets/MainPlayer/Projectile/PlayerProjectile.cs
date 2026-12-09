@@ -25,4 +25,9 @@ public class PlayerProjectile : MonoBehaviour
         yield return new WaitForSeconds(TimeToDie);
         Destroy(this.gameObject);
     }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("BordeEnemy")) Destroy(this.gameObject);
+    }
 }

@@ -58,7 +58,6 @@ public class PlayerMovement : MonoBehaviour
                 Instantiate(HomingProjectile, PlayerCannon.transform.position, this.transform.rotation);
                 if (timeTripleProjectile > 0)
                 {
-                    Debug.Log("Oh baby a triple");
                     Instantiate(HomingProjectile, PlayerCannon.transform.position + new Vector3(-0.2f, 0, 0), this.transform.rotation);
                     Instantiate(HomingProjectile, PlayerCannon.transform.position + new Vector3(0.2f, 0, 0), this.transform.rotation);
                 }
@@ -69,7 +68,6 @@ public class PlayerMovement : MonoBehaviour
                 Instantiate(ShootProjectile, PlayerCannon.transform.position, this.transform.rotation);
                 if (timeTripleProjectile > 0)
                 {
-                    Debug.Log("Oh baby a triple");
                     Instantiate(ShootProjectile, PlayerCannon.transform.position + new Vector3(-0.2f, 0, 0), this.transform.rotation);
                     Instantiate(ShootProjectile, PlayerCannon.transform.position + new Vector3(0.2f, 0, 0), this.transform.rotation);
                 }

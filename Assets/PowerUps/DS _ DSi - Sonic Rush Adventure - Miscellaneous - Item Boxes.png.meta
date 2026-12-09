@@ -1,0 +1,1042 @@
+fileFormatVersion: 2
+guid: ae28a7e14ceedf645a768c076f332c20
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4955008407216066270
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_0
+  - first:
+      213: -4654907500892890667
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_1
+  - first:
+      213: -6861727934371767981
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_2
+  - first:
+      213: 8289115102357761854
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_3
+  - first:
+      213: 2652843787864901372
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_4
+  - first:
+      213: -6040785065501058165
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_5
+  - first:
+      213: 5978519556445005222
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_6
+  - first:
+      213: 2316465895346040940
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_7
+  - first:
+      213: -2771831340598076570
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_8
+  - first:
+      213: -4070437327094064704
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_9
+  - first:
+      213: -1934413798012104009
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_10
+  - first:
+      213: -2998085739491064059
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_11
+  - first:
+      213: -3406596725309115268
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_12
+  - first:
+      213: -2593117478855325106
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_13
+  - first:
+      213: 2221346200016909144
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_14
+  - first:
+      213: 6135712874082373854
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_15
+  - first:
+      213: -2369719382220412638
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_16
+  - first:
+      213: 7678749920576843752
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_17
+  - first:
+      213: 9137430032475027887
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_18
+  - first:
+      213: -2936206153487852045
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_19
+  - first:
+      213: 2832781781717768968
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_20
+  - first:
+      213: 4937780929993767001
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_21
+  - first:
+      213: 6997040477594671671
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_22
+  - first:
+      213: -6698957693408484282
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_23
+  - first:
+      213: -4413692534767773900
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_24
+  - first:
+      213: 1403466426840137335
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_25
+  - first:
+      213: 3160004427146760865
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_26
+  - first:
+      213: -1211043108310757432
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_27
+  - first:
+      213: 2011383121777325488
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_28
+  - first:
+      213: 1535023473870619265
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_29
+  - first:
+      213: 5264803981732458771
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_30
+  - first:
+      213: 8724543333867809128
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_31
+  - first:
+      213: 4320381955698838119
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_32
+  - first:
+      213: 593306085202569450
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_33
+  - first:
+      213: -6608505624064609918
+    second: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 95
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221ffcc3b164c3bb0800000000000000
+      internalID: -4955008407216066270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 95
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d95afa6a42766fb0800000000000000
+      internalID: -4654907500892890667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 95
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35955667cce36c0a0800000000000000
+      internalID: -6861727934371767981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_3
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 95
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f2c5a944ad80370800000000000000
+      internalID: 8289115102357761854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_4
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 95
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf60a44ae5bc0d420800000000000000
+      internalID: 2652843787864901372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_5
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 95
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b13560df1da2ca0800000000000000
+      internalID: -6040785065501058165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_6
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 95
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a561ac6cd7f7f250800000000000000
+      internalID: 5978519556445005222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_7
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 95
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60786a657db52020800000000000000
+      internalID: 2316465895346040940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_8
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 95
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b5b5ed41a7889d0800000000000000
+      internalID: -2771831340598076570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_9
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 95
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9511e21d6e287c0800000000000000
+      internalID: -4070437327094064704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_10
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 55
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2dfd056e49725e0800000000000000
+      internalID: -1934413798012104009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_11
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 55
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507887b87e8a466d0800000000000000
+      internalID: -2998085739491064059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_12
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 55
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74f0f6c35659b0d0800000000000000
+      internalID: -3406596725309115268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_13
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 55
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ac8f35465630cd0800000000000000
+      internalID: -2593117478855325106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_14
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 55
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853fb27899ec3de10800000000000000
+      internalID: 2221346200016909144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_15
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 55
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0987fb95e662550800000000000000
+      internalID: 6135712874082373854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_16
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 55
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229e465f6c01d1fd0800000000000000
+      internalID: -2369719382220412638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_17
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 55
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8efaa077e56609a60800000000000000
+      internalID: 7678749920576843752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_18
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 55
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9f8adc33caece70800000000000000
+      internalID: 9137430032475027887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_19
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd5a026f008047d0800000000000000
+      internalID: -2936206153487852045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_20
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b5c719500105720800000000000000
+      internalID: 2832781781717768968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_21
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958f9f62895868440800000000000000
+      internalID: 4937780929993767001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_22
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a5f021e3b7a1160800000000000000
+      internalID: 6997040477594671671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_23
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644640f68758803a0800000000000000
+      internalID: -6698957693408484282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_24
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4379f5d360a6fb2c0800000000000000
+      internalID: -4413692534767773900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_25
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e3ef1874d1a7310800000000000000
+      internalID: 1403466426840137335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_26
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a29eb8b8479adb20800000000000000
+      internalID: 3160004427146760865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_27
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfc37995b2813fe0800000000000000
+      internalID: -1211043108310757432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_28
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b5f0c0ea4ed9eb10800000000000000
+      internalID: 2011383121777325488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_29
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182c1f177bf7d4510800000000000000
+      internalID: 1535023473870619265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_30
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 311b937c357501940800000000000000
+      internalID: 5264803981732458771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_31
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 31
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86961b200fdc31970800000000000000
+      internalID: 8724543333867809128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_32
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 7
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76acf639f7415fb30800000000000000
+      internalID: 4320381955698838119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_33
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 7
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8a393bdb8db3800800000000000000
+      internalID: 593306085202569450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_34
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 7
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2813575f52fd944a0800000000000000
+      internalID: -6608505624064609918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_0: -4955008407216066270
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_1: -4654907500892890667
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_10: -1934413798012104009
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_11: -2998085739491064059
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_12: -3406596725309115268
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_13: -2593117478855325106
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_14: 2221346200016909144
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_15: 6135712874082373854
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_16: -2369719382220412638
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_17: 7678749920576843752
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_18: 9137430032475027887
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_19: -2936206153487852045
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_2: -6861727934371767981
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_20: 2832781781717768968
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_21: 4937780929993767001
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_22: 6997040477594671671
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_23: -6698957693408484282
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_24: -4413692534767773900
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_25: 1403466426840137335
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_26: 3160004427146760865
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_27: -1211043108310757432
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_28: 2011383121777325488
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_29: 1535023473870619265
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_3: 8289115102357761854
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_30: 5264803981732458771
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_31: 8724543333867809128
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_32: 4320381955698838119
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_33: 593306085202569450
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_34: -6608505624064609918
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_4: 2652843787864901372
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_5: -6040785065501058165
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_6: 5978519556445005222
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_7: 2316465895346040940
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_8: -2771831340598076570
+      DS _ DSi - Sonic Rush Adventure - Miscellaneous - Item Boxes_9: -4070437327094064704
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

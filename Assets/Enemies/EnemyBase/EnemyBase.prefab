@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 4249789537769107992}
   - component: {fileID: 7542084751281305512}
   - component: {fileID: 5393412638080683401}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: EnemyBase
   m_TagString: Enemy
   m_Icon: {fileID: 0}
@@ -43,7 +43,7 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1488066820237267684}
-  m_BodyType: 0
+  m_BodyType: 1
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
@@ -133,7 +133,7 @@ GameObject:
   m_Component:
   - component: {fileID: 495158306447304716}
   - component: {fileID: 1964822318786243921}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Visuals
   m_TagString: Enemy
   m_Icon: {fileID: 0}
