@@ -38,6 +38,7 @@ public class EnemyBase : MonoBehaviour
         if (collision.CompareTag("PlayerProyectil"))
         {
             Destroy(collision.gameObject);
+            GameObject.Find("MainPlayer").GetComponent<PlayerMovement>().GetEXP(1);
 
             if (Random.Range(1, 10) == 5)
             {

@@ -1,6 +1,9 @@
 using System.Collections;
 using System.Collections.Generic;
+using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
+using static Unity.Tutorials.Editor.RichTextParser;
 
 public class EnemySpawner : MonoBehaviour
 {
@@ -21,13 +24,31 @@ public class EnemySpawner : MonoBehaviour
     [SerializeField] GameObject EnemyKamikazeP;
 
     private int enemiesSpawned;
+    private int previousDifficulty;
+    public int DifficultyLevel;
+    private TMP_Text TextDifficulty;
 
 
     void Start()
     {
         enemiesSpawned = 0;
+        DifficultyLevel = 0;
+        previousDifficulty = 0;
+        TextDifficulty = GameObject.Find("TextDifficulty").GetComponent<TMP_Text>();
         StartCoroutine(EnemySpawn());
     }
+
+    private void CheckDifficulty()
+    { // Cada diez enemigos, la velocidad de spawn es un 10% más rápida
+        DifficultyLevel = (int)enemiesSpawned / 20;
+        if (previousDifficulty != DifficultyLevel)
+        {
+            previousDifficulty = DifficultyLevel;
+            EnemySpawnFrequency = EnemySpawnFrequency * 0.9f;
+            TextDifficulty.text = (DifficultyLevel + 1).ToString();
+        }
+    } // No he encontrado una fórmula satisfactoria para hacerlo más lindo :P
+    // Lo negativo es que se vuelve injugable pasado cierto tiempo
 
     IEnumerator EnemySpawn()
     {
@@ -57,6 +78,7 @@ public class EnemySpawner : MonoBehaviour
 
             Instantiate(EnemySpawned, randomPosition, Quaternion.identity);
             enemiesSpawned += 1;
+            CheckDifficulty();
         }
         //yield return null; // Si me da tiempo me gustaría quitar el spawn de enemigos en cierto punto
                            // con la condición del bucle para que aparezca un jefe

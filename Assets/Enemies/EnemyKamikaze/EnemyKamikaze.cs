@@ -37,6 +37,7 @@ public class EnemyKamikaze : MonoBehaviour
         if (collision.CompareTag("PlayerProyectil"))
         {
             Destroy(collision.gameObject);
+            GameObject.Find("MainPlayer").GetComponent<PlayerMovement>().GetEXP(2);
 
             if (Random.Range(1,6) == 5)
             {

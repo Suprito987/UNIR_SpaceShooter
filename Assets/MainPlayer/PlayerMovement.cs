@@ -1,5 +1,6 @@
 using NUnit.Framework.Constraints;
 using System;
+using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -26,11 +27,17 @@ public class PlayerMovement : MonoBehaviour
     private float timeToFire;
 
     public int health;
+    private TMP_Text textHealth;
     [SerializeField] float immuneTime;
     private float timeLeftImmunity;
 
     [SerializeField] GameObject PlayerShield;
     [SerializeField] GameObject PlayerCannon;
+
+    public int PlayerLevel;
+    public int PlayerEXP;
+    private UnityEngine.UI.Slider SliderEXP;
+    private TMP_Text TextLevel;
 
     void Start()
     {
@@ -38,6 +45,15 @@ public class PlayerMovement : MonoBehaviour
         _anim = GetComponent<Animator>();
         timeToFire = 0;
         timeLeftImmunity = 0;
+
+        textHealth = GameObject.Find("TextHealth").GetComponent<TMP_Text>();
+        textHealth.text = health.ToString();
+
+        SliderEXP = GameObject.Find("PlayerSlider").GetComponent<UnityEngine.UI.Slider>();
+        TextLevel = GameObject.Find("TextLevel").GetComponent<TMP_Text>();
+
+        PlayerLevel = 1;
+        PlayerEXP = 0;
     }
 
     // Update is called once per frame
@@ -74,9 +90,27 @@ public class PlayerMovement : MonoBehaviour
                 timeToFire = 0;
             }
         }
-
         _anim.SetBool("Recovering", timeLeftImmunity > 0);
         _anim.SetBool("HorizontalMove", _rb.linearVelocityX > 0.1 || _rb.linearVelocityX < -0.1);
+    }
+
+    public void GetEXP(int exp)
+    {
+        PlayerEXP += exp;
+        if (PlayerEXP > PlayerLevel * 10)
+        {
+            LevelUp();
+        }
+        SliderEXP.value = PlayerEXP;
+    }
+
+    private void LevelUp()
+    {
+        PlayerEXP = 0;
+        PlayerLevel += 1;
+        PlayerFireRate *= 0.95f;
+        SliderEXP.maxValue = PlayerLevel * 10;
+        TextLevel.text = PlayerLevel.ToString();
     }
 
     private void Awake()
@@ -98,7 +132,7 @@ public class PlayerMovement : MonoBehaviour
         //inputFire.action.performed += OnFire;
         inputFire.action.canceled += OnFire;
 
-        inputBomb.action.started += OnBomb;
+        //inputBomb.action.started += OnBomb;
         //inputBomb.action.performed += OnBomb;
         //inputBomb.action.canceled += OnBomb;
     }
@@ -127,8 +161,9 @@ public class PlayerMovement : MonoBehaviour
 
     private void OnBomb(InputAction.CallbackContext ctx)
     {
-        Debug.Log($"Bomb {ctx.action} - {ctx.phase}");
+        //Debug.Log($"Bomb {ctx.action} - {ctx.phase}");
         //throw new NotImplementedException();
+        // Molaría un poder especial recargable o un power-up que te diera un uso de ataque especial
     }
 
     private void OnDisable()
@@ -163,7 +198,12 @@ public class PlayerMovement : MonoBehaviour
             else
             {
                 health -= 1;
+                textHealth.text = health.ToString();
                 timeLeftImmunity = immuneTime;
+                if (health < 1)
+                {
+                    // Gameover
+                }
             }
         }
         if (collision.CompareTag("PU_Shield"))
