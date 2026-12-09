@@ -1115,7 +1115,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   TopLeft: {fileID: 725387732}
   BottonRight: {fileID: 1171245511}
-  EnemySpawnFrequency: 0.5
+  EnemySpawnFrequency: 2
   EnemyBaseP: {fileID: 1488066820237267684, guid: 3252a7f7f8b7980498e37e5bcfeebb62, type: 3}
   EnemyLateralP: {fileID: 343877712098292035, guid: 542b416508ca5dc4cb7185b61e36b94b, type: 3}
   EnemyKamikazeP: {fileID: 3701425092780686934, guid: 38f4f1eafba447241b55d313b791b5f7, type: 3}
