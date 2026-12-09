@@ -7,6 +7,10 @@ public class EnemyBase : MonoBehaviour
     [SerializeField] float EnemyFireRate;
     [SerializeField] GameObject EnemyBaseProjectile;
 
+    [SerializeField] GameObject PU_Shield;
+    [SerializeField] GameObject PU_TripleShot;
+    [SerializeField] GameObject PU_HomingShot;
+
     private float timeToFire;
 
     private Rigidbody2D _rb;
@@ -34,6 +38,17 @@ public class EnemyBase : MonoBehaviour
         if (collision.CompareTag("PlayerProyectil"))
         {
             Destroy(collision.gameObject);
+
+            if (Random.Range(1, 10) == 5)
+            {
+                int PU_Select = Random.Range(1, 4);
+                GameObject PU_Spawn;
+                if (PU_Select == 1) { PU_Spawn = PU_Shield; }
+                else if (PU_Select == 2) PU_Spawn = PU_TripleShot;
+                else PU_Spawn = PU_HomingShot;
+                Instantiate(PU_Spawn, this.transform.position, Quaternion.identity);
+            }
+
             Destroy(this.gameObject);
         }
         if (collision.CompareTag("BordeEnemy")) Destroy(this.gameObject);

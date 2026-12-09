@@ -15,5 +15,6 @@ public class PowerUp : MonoBehaviour
         {
             Destroy(this.gameObject, 0.05f);
         }
+        if (collision.CompareTag("BordeEnemy")) Destroy(this.gameObject);
     }
 }

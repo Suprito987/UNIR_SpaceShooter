@@ -31,13 +31,13 @@ public class EnemySpawner : MonoBehaviour
 
     IEnumerator EnemySpawn()
     {
-        GameObject EnemySpawned = EnemyBaseP;
+        GameObject EnemySpawned;
         while (true)
         {
             yield return new WaitForSeconds(EnemySpawnFrequency);
             float randomX = Random.Range(TopLeft.position.x, BottonRight.position.x);
             float randomY = Random.Range(TopLeft.position.y, BottonRight.position.y);
-            Vector2 randomPosition = new Vector2(randomX, randomY);
+            Vector2 randomPosition = new (randomX, randomY);
 
             // Esto sería más lindo y escalable usando listas y otros métodos :P
             if (enemiesSpawned < 10) EnemySpawned = EnemyBaseP;

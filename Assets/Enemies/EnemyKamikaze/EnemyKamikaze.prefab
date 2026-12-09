@@ -122,6 +122,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   ProjectileSpeed: 4
   ProjectileHomingGrade: 100
+  PU_Shield: {fileID: 6010156324229012364, guid: 51579e97e3f965a4ea957be726914192, type: 3}
+  PU_TripleShot: {fileID: 3192137826456587029, guid: 3dffe04ebe66322438d4f0a97e01aae5, type: 3}
+  PU_HomingShot: {fileID: 8854502677168179543, guid: 33af0d62d2222fb4fae74df811bfb254, type: 3}
 --- !u!1 &6139810085289107663
 GameObject:
   m_ObjectHideFlags: 0

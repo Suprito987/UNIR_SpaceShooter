@@ -35,7 +35,7 @@ public class HomingProjectile : MonoBehaviour
             _rb.angularVelocity = -rotateAmount * ProjectileHomingGrade;
             _rb.linearVelocity = transform.up * ProjectileSpeed;
         }
-        catch (MissingReferenceException e)
+        catch (MissingReferenceException)
         {
             FindObjective();
         }
