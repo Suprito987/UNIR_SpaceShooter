@@ -3,6 +3,7 @@ using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -24,6 +25,7 @@ public class PlayerMovement : MonoBehaviour
 
     private Rigidbody2D _rb;
     private Animator _anim;
+    private AudioSource _audio;
     private float timeToFire;
 
     public int health;
@@ -43,14 +45,18 @@ public class PlayerMovement : MonoBehaviour
     {
         _rb = GetComponent<Rigidbody2D>();
         _anim = GetComponent<Animator>();
+        _audio = GetComponent<AudioSource>();
         timeToFire = 0;
         timeLeftImmunity = 0;
+        
+        if (SceneManager.GetActiveScene().name == "Level1")
+        {
+            textHealth = GameObject.Find("TextHealth").GetComponent<TMP_Text>();
+            textHealth.text = health.ToString();
 
-        textHealth = GameObject.Find("TextHealth").GetComponent<TMP_Text>();
-        textHealth.text = health.ToString();
-
-        SliderEXP = GameObject.Find("PlayerSlider").GetComponent<UnityEngine.UI.Slider>();
-        TextLevel = GameObject.Find("TextLevel").GetComponent<TMP_Text>();
+            SliderEXP = GameObject.Find("PlayerSlider").GetComponent<UnityEngine.UI.Slider>();
+            TextLevel = GameObject.Find("TextLevel").GetComponent<TMP_Text>();
+        }
 
         PlayerLevel = 1;
         PlayerEXP = 0;
@@ -72,6 +78,7 @@ public class PlayerMovement : MonoBehaviour
             if (timeHomingProjectile > 0)
             {
                 Instantiate(HomingProjectile, PlayerCannon.transform.position, this.transform.rotation);
+                _audio.Play();
                 if (timeTripleProjectile > 0)
                 {
                     Instantiate(HomingProjectile, PlayerCannon.transform.position + new Vector3(-0.2f, 0, 0), this.transform.rotation);
@@ -82,6 +89,7 @@ public class PlayerMovement : MonoBehaviour
             else
             {
                 Instantiate(ShootProjectile, PlayerCannon.transform.position, this.transform.rotation);
+                _audio.Play();
                 if (timeTripleProjectile > 0)
                 {
                     Instantiate(ShootProjectile, PlayerCannon.transform.position + new Vector3(-0.2f, 0, 0), this.transform.rotation);

@@ -204,5 +204,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   ProjectileSpeed: 10
   ProjectileHomingGrade: 999
-  TimeToDie: 10
-  objective: {fileID: 0}
+  TimeToDie: 2
+  attackPlayer: 0
